@@ -1,6 +1,4 @@
 #include "student.h"
-
-// Default constructor
 Student::Student() {
     studentID = 0;
     name = "";
@@ -8,7 +6,7 @@ Student::Student() {
     course = "";
 }
 
-// Set data
+
 void Student::setData(int id, string n, int a, string c) {
     studentID = id;
     name = n;
@@ -16,7 +14,7 @@ void Student::setData(int id, string n, int a, string c) {
     course = c;
 }
 
-// Getters
+
 int Student::getStudentID() {
     return studentID;
 }
@@ -33,7 +31,7 @@ string Student::getCourse() {
     return course;
 }
 
-// Setters
+
 void Student::setName(string n) {
     name = n;
 }
@@ -46,7 +44,7 @@ void Student::setCourse(string c) {
     course = c;
 }
 
-// Display
+
 void Student::display() {
     cout << "\nStudent ID: " << studentID << endl;
     cout << "Name: " << name << endl;
@@ -54,7 +52,7 @@ void Student::display() {
     cout << "Course: " << course << endl;
 }
 
-// Add student
+
 void addStudent(Student students[], int &count) {
 
     if (count >= MAX) {
@@ -88,7 +86,7 @@ void addStudent(Student students[], int &count) {
     cout << "Student added successfully.\n";
 }
 
-// Display students
+
 void displayStudents(Student students[], int count) {
 
     if (count == 0) {
@@ -103,7 +101,7 @@ void displayStudents(Student students[], int count) {
     }
 }
 
-// Search student
+
 void searchStudent(Student students[], int count) {
 
     int id;
@@ -129,7 +127,7 @@ void searchStudent(Student students[], int count) {
     }
 }
 
-// Update student
+
 void updateStudent(Student students[], int count) {
 
     int id;
@@ -174,7 +172,7 @@ void updateStudent(Student students[], int count) {
     }
 }
 
-// Delete student
+
 void deleteStudent(Student students[], int &count) {
 
     int id;
